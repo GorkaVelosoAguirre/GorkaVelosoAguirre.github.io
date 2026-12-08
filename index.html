@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Gorka Veloso Aguirre, desarrollador de software junior en Bilbao. Experiencia, formación y proyectos.">
+  <title>Gorka Veloso Aguirre · Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body class="editorial">
+  <header class="site-nav paper">
+    <span class="signature"><b>GVA</b> Gorka Veloso Aguirre</span>
+    <nav aria-label="Portfolio">
+      <a href="#editorial-perfil">Sobre mí</a>
+      <a href="#editorial-proyecto">Proyectos</a>
+      <a href="https://github.com/GorkaVelosoAguirre">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="editorial-hero" id="editorial" aria-labelledby="editorial-title">
+      <div class="paper hero-layout">
+        <div>
+          <p class="label">Desarrollador de software junior · Bilbao</p>
+          <h1 id="editorial-title">Desarrollo de software <em>y datos.</em></h1>
+        </div>
+        <div class="hero-intro">
+          <p>Soy Gorka Veloso Aguirre. He trabajado en aplicaciones web y móviles y ahora amplío mi formación en ingeniería de datos e inteligencia artificial.</p>
+          <div class="hero-links">
+            <a class="button" href="#editorial-perfil">Ver trayectoria</a>
+            <a class="button" href="#editorial-proyecto">Ver proyectos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="paper">
+      <section class="editorial-profile" id="editorial-perfil" aria-labelledby="editorial-profile-title">
+        <h2 id="editorial-profile-title">Sobre mí</h2>
+        <div class="profile-grid">
+          <div class="profile-card profile-experience">
+            <h3>Experiencia</h3>
+            <dl class="profile-list">
+              <div>
+                <dt>Desarrollador web y móvil en prácticas</dt>
+                <dd class="profile-meta">Grupo Campus · 2026</dd>
+                <dd>Desarrollé funcionalidades para el panel de Piscinae con AngularJS y C# (.NET) y colaboré en su app móvil con Framework7. Para la Federación Vizcaína de Pádel trabajé en la web pública con ASP.NET Razor y en endpoints de la API.</dd>
+              </div>
+            </dl>
+          </div>
+          <div class="profile-card profile-education">
+            <h3>Formación</h3>
+            <dl class="profile-list">
+              <div><dt>Data Engineering &amp; IA</dt><dd class="profile-meta">Laner · Desde 2026 · En curso</dd></div>
+              <div><dt>Grado Superior en Desarrollo de Aplicaciones Multiplataforma</dt><dd class="profile-meta">CIFP Elorrieta Erreka Mari LHII · 2024–2026</dd></div>
+              <div><dt>Piscina de programación</dt><dd class="profile-meta">42 Urduliz · 2025</dd></div>
+            </dl>
+          </div>
+          <div class="profile-card profile-community">
+            <h3>Voluntariado</h3>
+            <p>Apoyo socioeducativo en Txilin-Txalan, Cáritas Bilbao, desde 2022.</p>
+          </div>
+          <div class="profile-card profile-languages">
+            <h3>Idiomas</h3>
+            <p>Castellano nativo · Euskera B2 · Inglés Cambridge First (FCE)</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="editorial-tech" aria-labelledby="editorial-tech-title">
+        <div class="tech-heading">
+          <h2 id="editorial-tech-title">Tecnologías</h2>
+          <button type="button" class="tech-toggle" aria-controls="editorial-tech-cards" hidden>Pausar</button>
+        </div>
+        <div class="tech-viewport" id="editorial-tech-cards" role="region" aria-label="Tarjetas de tecnologías" tabindex="0">
+          <ul class="tech-track">
+            <li><span>Web</span><strong>AngularJS</strong></li>
+            <li><span>Backend</span><strong>C# / .NET</strong></li>
+            <li><span>Móvil</span><strong>Kotlin</strong></li>
+            <li><span>Web</span><strong>TypeScript</strong></li>
+            <li><span>Datos</span><strong>Python</strong></li>
+            <li><span>Móvil</span><strong>Framework7</strong></li>
+            <li><span>Bases de datos</span><strong>MySQL</strong></li>
+            <li><span>Herramientas</span><strong>Git</strong></li>
+            <li><span>Machine learning</span><strong>scikit-learn</strong></li>
+            <li><span>MLOps</span><strong>MLflow</strong></li>
+            <li><span>Web</span><strong>Angular</strong></li>
+            <li><span>Lenguajes</span><strong>Java</strong></li>
+          </ul>
+        </div>
+      </section>
+
+
+      <section class="editorial-projects" id="editorial-proyecto" aria-labelledby="editorial-projects-title">
+        <h2 id="editorial-projects-title">Proyectos</h2>
+        <article class="editorial-case">
+          <h3><a href="https://github.com/GorkaVelosoAguirre/mlops-tarea-2">Predicción de la duración de viajes en taxi</a></h3>
+          <div>
+            <p>Entrené un modelo Random Forest para estimar la duración de los viajes en taxi verde de Nueva York a partir de la distancia y las zonas de recogida y destino. El flujo prepara los datos de enero a marzo de 2023 para entrenamiento, validación y prueba, ajusta los hiperparámetros con Hyperopt y usa MLflow para registrar los experimentos y el modelo seleccionado.</p>
+            <ul class="tags" aria-label="Tecnologías del proyecto"><li>Python</li><li>scikit-learn</li><li>MLflow</li></ul>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer paper">
+    <span>Gorka Veloso Aguirre</span>
+    <a href="https://github.com/GorkaVelosoAguirre">Perfil de GitHub</a>
+  </footer>
+</body>
+</html>
